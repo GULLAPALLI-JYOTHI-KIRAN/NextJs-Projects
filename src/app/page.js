@@ -1,10 +1,15 @@
 import Image from "next/image";
 import styles from "./page.module.css";
-
+import asserts from "@/asserts/asserts";
+import { Icons } from "@/asserts/asserts";
 export default function Home() {
+  // console.log(asserts);
+  console.log(Icons);
+
   return (
     <div className={styles.page}>
       <main className={styles.main}>
+        <img src={asserts.campus1.src}></img>
         <Image
           className={styles.logo}
           src="/next.svg"
